@@ -1,0 +1,3 @@
+Study Python
+Complete the computer workshop exercises
+Review file handling
